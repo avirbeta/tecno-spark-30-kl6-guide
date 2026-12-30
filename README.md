@@ -21,6 +21,12 @@
 
 > Скриншоты сняты с этого же телефона уже после установки LineageOS 21 (ADB `screencap`).
 
+## Скачать одним архивом
+
+- **[TECNO-Spark-30-KL6-guide.zip — Google Диск](https://drive.google.com/file/d/1ehc__pfKzJeua-3ksbDREN278HPF7OBA/view?usp=sharing)** — 40.86 МиБ: этот README, `LICENSE`, 8 скриншотов, `boot\boot-stock-hios.img` и `boot\boot-magisk-hios.img`.
+  SHA-256 архива: `3dab1de41a252e1e7a83a6c7fa70fbe3bd544661f8ad3abc7aa6c58cb0cbfcb2`
+- Полный архив с разделами (`super.img` 10.57 ГБ + `boot`/`vendor_boot`/`vbmeta`/`dtbo` и т.д., 8.06 ГиБ) — собирается по инструкции из раздела «Бэкапы».
+
 ---
 
 ## ⚠️ Сначала прочти
